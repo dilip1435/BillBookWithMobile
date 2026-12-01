@@ -1,0 +1,24 @@
+directories:
+  output: release
+  buildResources: build
+appId: in.billbook.desktop
+productName: BillBook
+files:
+  - filter:
+      - dist/**
+      - package.json
+extraResources:
+  - from: ../client/dist
+    to: client
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  shortcutName: BillBook
+electronVersion: 45.4.1
