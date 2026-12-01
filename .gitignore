@@ -3,10 +3,10 @@ uploads/
 node_modules/
 client/dist/
 desktop/dist/
-desktop/release/
+desktop/release/win-unpacked/
+desktop/release/builder-*.yml
 *.db
 *.db-wal
 *.db-shm
 .env
 client/dist-android/
-mobile/release/
