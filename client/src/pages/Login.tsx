@@ -6,6 +6,7 @@ import { useAuth } from '../auth.tsx';
 import { IS_LOCAL } from '../platform.ts';
 import type { User } from '../types.ts';
 import { Button, ErrorMsg, Field, Input, PasswordInput, Spinner } from '../components/ui.tsx';
+import logo from '../assets/logo.png';
 
 export default function Login() {
   const { user, login, setUser } = useAuth();
@@ -53,6 +54,7 @@ export default function Login() {
     <div className="flex min-h-screen items-center justify-center p-4">
       <form onSubmit={submit} className="w-full max-w-sm space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow">
         <div>
+          <img src={logo} alt="" className="mb-2 h-12 w-12" />
           <h1 className="text-2xl font-bold">BillBook</h1>
           <p className="text-sm text-slate-500">{setup ? 'Welcome! Choose a password to protect BillBook on this phone.' : 'GST invoicing & quotations — admin login'}</p>
         </div>

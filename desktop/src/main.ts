@@ -83,6 +83,7 @@ function createWindow() {
     minWidth: 1000,
     minHeight: 600,
     title: 'BillBook',
+    icon: path.join(__dirname, 'icon.png'),
     backgroundColor: '#f1f5f9',
     show: false,
     webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true },

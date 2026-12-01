@@ -19,3 +19,4 @@ await build({
 });
 // connection.ts reads schema.sql next to the running file.
 fs.copyFileSync('../server/src/db/schema.sql', 'dist/schema.sql');
+fs.copyFileSync('build/icon.png', 'dist/icon.png'); // window/taskbar icon
