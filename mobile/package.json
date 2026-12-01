@@ -1,0 +1,24 @@
+{
+  "name": "billbook-mobile",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Android app (Capacitor) wrapping the BillBook client in local mode",
+  "scripts": {
+    "web": "npm run build:android --prefix ../client",
+    "sync": "npm run web && cap sync android",
+    "apk": "node scripts/build-apk.mjs",
+    "run": "npm run sync && cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/browser": "^8.0.5",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/share": "^8.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2"
+  }
+}

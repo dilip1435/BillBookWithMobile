@@ -1,0 +1,41 @@
+{
+  "name": "billbook-desktop",
+  "productName": "BillBook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BillBook – GST invoicing & quotations",
+  "author": "BillBook",
+  "main": "dist/main.cjs",
+  "scripts": {
+    "bundle": "node build.mjs",
+    "dev": "npm run bundle && electron .",
+    "typecheck": "tsc --noEmit",
+    "pack": "npm run bundle && electron-builder --dir",
+    "dist": "npm run bundle && electron-builder"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "electron": "45.4.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.0"
+  },
+  "build": {
+    "appId": "in.billbook.desktop",
+    "productName": "BillBook",
+    "directories": { "output": "release" },
+    "files": ["dist/**", "package.json"],
+    "extraResources": [{ "from": "../client/dist", "to": "client" }],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "shortcutName": "BillBook"
+    }
+  }
+}

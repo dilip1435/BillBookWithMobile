@@ -1,0 +1,11 @@
+{
+  "appId": "in.billbook.mobile",
+  "appName": "BillBook",
+  "webDir": "../client/dist-android",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

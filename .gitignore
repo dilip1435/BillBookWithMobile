@@ -1,0 +1,12 @@
+data/
+uploads/
+node_modules/
+client/dist/
+desktop/dist/
+desktop/release/
+*.db
+*.db-wal
+*.db-shm
+.env
+client/dist-android/
+mobile/release/
